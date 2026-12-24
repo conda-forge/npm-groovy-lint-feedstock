@@ -1,5 +1,5 @@
 context:
-  version: "19.0.2"
+  version: "19.0.3"
 
 package:
   name: npm-groovy-lint
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/npm-groovy-lint/-/npm-groovy-lint-${{ version }}.tgz
-  sha256: 3f27dcd990e9d0156c8c37eb376740ec6c5ceb290ac36321a6bd44fe551fcef8
+  sha256: b3ba013f4c4b6e04cbb1af2ca810c20301002d9b1bbc62a55ba0f089eba9ef10
 
 build:
   number: 0
